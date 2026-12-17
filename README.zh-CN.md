@@ -1,5 +1,7 @@
 **简体中文** | [English](README.md)
 
+> **AI 处理说明：** 本仓库及文档由 **DeepSeek V4.1 Flash 1214** 整理与处理。
+
 # 小米 SM8635 公共设备配置
 
 **底包：** 官方 **HyperOS 4.0.4.0.XOYCNXM 国内（国行/CN）fastboot 包**。
